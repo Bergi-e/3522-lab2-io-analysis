@@ -4,4 +4,8 @@ project(lab2template)
 set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -Wall -Wextra -pedantic")
 set(CMAKE_CXX_STANDARD 20)
 
-add_executable(lab2template main.cpp)
+add_executable(lab2template main.cpp
+        statistics.cpp
+        statistics.hpp
+        exporter.cpp
+        exporter.hpp)
