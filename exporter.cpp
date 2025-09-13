@@ -3,9 +3,12 @@
 #include <fstream>
 #include <cstdlib>
 #include <iomanip>
+#include <ctime>
 
 void export_readings(const std::string &out_path) {
-    std::cerr << "export_readings is not implemented yet! (path: " << out_path << "?\n";
+
+    std::srand(static_cast<unsigned>(std::time(nullptr)));
+
     constexpr int MIN_COUNT = 512;
     constexpr int MAX_COUNT = 1024;
     const int count = std::rand() % (MAX_COUNT - MIN_COUNT + 1) + MIN_COUNT;
@@ -25,9 +28,4 @@ void export_readings(const std::string &out_path) {
         fout << i << ' ' << reading << '\n';
     }
     fout.close();
-
-
-
-
-
 }
