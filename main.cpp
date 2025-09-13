@@ -1,9 +1,9 @@
 //Name: Jayden Bergstrome
 //Student# : A01434566
 
-#include <iostream>
+#include "exporter.hpp"
 
 int main() {
-    std::cout << "Lab 2, Hello, World!" << std::endl;
+    export_readings("Readings.txt");
     return 0;
 }
